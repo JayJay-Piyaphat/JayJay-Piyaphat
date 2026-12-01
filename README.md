@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Piyaphat (JayJay) 👋</h1>
+<h1 align="center">Hi, I'm Piyaphat (JayJay)</h1>
 <p align="center">
   Computer Engineering student at Kasetsart University · Bangkok, Thailand<br/>
   I like turning real business problems into working software and data products.
@@ -12,10 +12,10 @@
 
 ### About me
 
-- 🎓 Third-year Computer Engineering student, Kasetsart University (expected 2028)
-- 💼 Interested in **software engineering** and **business analysis**: understanding what users need, then building it
-- 🔭 Recently: a restaurant analytics MVP on the Toast POS API, built from requirements gathered with a real restaurant owner in California
-- 🛠️ Comfortable across the stack: web apps, SQL/NoSQL databases, data pipelines and dashboards, and IoT hardware
+- Third-year Computer Engineering student, Kasetsart University (expected 2028)
+- Interested in **software engineering** and **business analysis**: understanding what users need, then building it
+- Recently: a restaurant analytics MVP on the Toast POS API, built from requirements gathered with a real restaurant owner in California
+- Comfortable across the stack: web apps, SQL/NoSQL databases, data pipelines and dashboards, and IoT hardware
 
 ### Featured projects
 
@@ -23,7 +23,7 @@
 |---|---|---|
 | **Restaurant POS Analytics MVP** | Tracks ingredient usage and best-selling menu items from Toast POS transactions; dashboards for owner and branches | FastAPI · React · Vite |
 | [**KU Marketplace**](https://github.com/mou2548/ku-marketplace) | Campus marketplace with listings, trading, giveaways and OTP login. I built the chat APIs and in-chat image sharing | NestJS · Next.js · Prisma · PostgreSQL · Redis |
-| **Disease Surveillance System** | Disease-reporting platform for hospitals with a provincial map and statistics, using two databases | React · TypeScript · Express · MongoDB · SQL Server · Docker |
+| [**Disease Surveillance System**](https://github.com/Rantod-cmd/Database-Project) | Disease-reporting platform for hospitals with a provincial map and statistics, using two databases | React · TypeScript · Express · MongoDB · SQL Server · Docker |
 | **Airbnb New York Business Analysis** | ETL pipeline, data warehouse and dashboards with spatial and weather data | Python · RapidMiner · MySQL · Tableau |
 | [**Bomb Defusal IoT Game**](https://github.com/jjentaa/hardware-project-yr1) | Two-player cooperative game on ESP32-S3 boards linked over MQTT | MicroPython · MQTT · Node-RED |
 | [**KU-Meal**](https://github.com/mou2548/ku-meal) | Hackathon canteen ordering app with PromptPay QR payment and queue numbers | React · Tailwind CSS · Supabase |
