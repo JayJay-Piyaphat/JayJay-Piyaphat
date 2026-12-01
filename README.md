@@ -1,7 +1,11 @@
 <h1 align="center">Hi, I'm Piyaphat (JayJay)</h1>
+
 <p align="center">
-  Computer Engineering student at Kasetsart University · Bangkok, Thailand<br/>
-  I like turning real business problems into working software and data products.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Computer+Engineering+%40+Kasetsart+University;Turning+business+problems+into+software" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  Bangkok, Thailand · I like turning real business problems into working software and data products.
 </p>
 
 <p align="center">
@@ -14,14 +18,14 @@
 
 - Third-year Computer Engineering student, Kasetsart University (expected 2028)
 - Interested in **software engineering** and **business analysis**: understanding what users need, then building it
-- Recently: a restaurant analytics MVP on the Toast POS API, built from requirements gathered with a real restaurant owner in California
+- Recently: a multi-branch sales analytics MVP on the Toast POS API, built in two weeks from requirements gathered with a real restaurant owner in California
 - Comfortable across the stack: web apps, SQL/NoSQL databases, data pipelines and dashboards, and IoT hardware
 
 ### Featured projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| **Restaurant POS Analytics MVP** | Tracks ingredient usage and best-selling menu items from Toast POS transactions; dashboards for owner and branches | FastAPI · React · Vite |
+| [**Restaurant POS Analytics MVP**](https://github.com/JayJay-Piyaphat/Restaurant_toast_pos_mvp) | Bilingual dashboard that combines live Toast POS sales from several branches of a real restaurant, with menu analytics and a 7-day sales forecast. Rate-limit-aware API client and self-healing SQLite cache | FastAPI · SQLite · React · Vite · Docker |
 | [**KU Marketplace**](https://github.com/mou2548/ku-marketplace) | Campus marketplace with listings, trading, giveaways and OTP login. I built the chat APIs and in-chat image sharing | NestJS · Next.js · Prisma · PostgreSQL · Redis |
 | [**Disease Surveillance System**](https://github.com/Rantod-cmd/Database-Project) | Disease-reporting platform for hospitals with a provincial map and statistics, using two databases | React · TypeScript · Express · MongoDB · SQL Server · Docker |
 | **Airbnb New York Business Analysis** | ETL pipeline, data warehouse and dashboards with spatial and weather data | Python · RapidMiner · MySQL · Tableau |
@@ -31,52 +35,57 @@
 ### Tech stack
 
 **Languages**<br/>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat)
+![C](https://img.shields.io/badge/C-555555?style=flat)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat)
+![JavaScript](https://img.shields.io/badge/JavaScript-C9A400?style=flat)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat)
 
 **Web & Backend**<br/>
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![React](https://img.shields.io/badge/React-1F8FB3?style=flat)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat)
+![Node.js / Express](https://img.shields.io/badge/Node.js_/_Express-339933?style=flat)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat)
 
 **Databases**<br/>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat)
 
 **Data & ML**<br/>
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat)
 ![RapidMiner](https://img.shields.io/badge/RapidMiner-EF7B00?style=flat)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat)
 
 **Embedded & Hardware**<br/>
-![ESP32](https://img.shields.io/badge/ESP32--S3-E7352C?style=flat&logo=espressif&logoColor=white)
-![MicroPython](https://img.shields.io/badge/MicroPython-2B2728?style=flat&logo=micropython&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat&logo=mqtt&logoColor=white)
-![Node-RED](https://img.shields.io/badge/Node--RED-8F0000?style=flat&logo=nodered&logoColor=white)
+![ESP32-S3](https://img.shields.io/badge/ESP32--S3-E7352C?style=flat)
+![MicroPython](https://img.shields.io/badge/MicroPython-2B2728?style=flat)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat)
+![Node-RED](https://img.shields.io/badge/Node--RED-8F0000?style=flat)
 ![EasyEDA](https://img.shields.io/badge/EasyEDA-1765F6?style=flat)
-![FreeCAD](https://img.shields.io/badge/FreeCAD-729FCF?style=flat&logo=freecad&logoColor=white)
+![FreeCAD](https://img.shields.io/badge/FreeCAD-729FCF?style=flat)
 
 **Tools**<br/>
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Miro](https://img.shields.io/badge/Miro-050038?style=flat&logo=miro&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat)
+![Miro](https://img.shields.io/badge/Miro-050038?style=flat)
 
 ---
 
